@@ -1,0 +1,31 @@
+{
+  "name": "sentiment-analysis-hf-space",
+  "version": "1.0.0",
+  "description": "Sentiment Analysis Model deployed on Hugging Face Spaces",
+  "main": "app.py",
+  "scripts": {
+    "start": "python app.py",
+    "dev": "python app.py",
+    "train": "python models/sentiment_model.py",
+    "test": "python -m pytest tests/",
+    "deploy": "bash deploy.sh"
+  },
+  "keywords": [
+    "sentiment-analysis",
+    "machine-learning",
+    "fastapi",
+    "huggingface",
+    "spaces",
+    "nlp"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/sentiment-analysis-hf-space.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/sentiment-analysis-hf-space/issues"
+  },
+  "homepage": "https://huggingface.co/spaces/your-username/sentiment-analysis-demo"
+}
